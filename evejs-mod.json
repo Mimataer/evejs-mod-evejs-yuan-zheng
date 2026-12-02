@@ -1,11 +1,11 @@
 {
   "author": {
-    "id": "au-mwhvr4ds3ji8",
-    "keyId": "1e74f0de8f5f",
+    "id": "au-mwxfmuhq1j5p",
+    "keyId": "8ffff1ca5559",
     "name": "Mimataer"
   },
   "category": "玩法",
-  "changelog": "",
+  "changelog": "适配261130.2版本",
   "conflicts": [],
   "delisted": false,
   "description": "按 EVE University wiki 还原全部 DED 远征：异常触发、站点生成、房间刷怪、Boss 掉落与星际代理处显示。本包只含远征内容。",
@@ -14,28 +14,29 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.1.21/evejs-yuan-zheng-1.1.21.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.2.0/evejs-yuan-zheng-1.2.0.zip"
     }
   ],
   "evejsVersions": [
-    "261115.x"
+    "261115.x",
+    "261130.x"
   ],
   "featured": false,
   "highlights": [],
   "history": [],
   "id": "evejs-yuan-zheng",
-  "publishedAt": "2026-11-21",
+  "publishedAt": "2026-12-02",
   "readme": [
     "- 聊天框输入 `/escalate client-dungeon:2477` 可在当前星系生成对应站点\n- 生成后打开远征日志，跃迁到站点并沿加速轨道推进\n- 击败最后一间首领即可完成；建筑首领被毁后原地出现货柜",
     "其它命令：`/dungeon`（当前星系活动副本状态）、`/dungeonpurge [all|id...]`（清掉卡住的实例，任务实例跳过）、`/dungeonrefresh [all]`（清完并立刻重刷）、`/sitehere`、`/sitegates`、`/purgeexpeditions`（清理本角色远征）。"
   ],
   "repo": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng",
   "requiresRestart": true,
-  "sha256": "fe7e6042c4f776e680bb4aa4302a8e526c5c1816301c9da9151fdadd286c6073",
-  "sizeBytes": 97039,
+  "sha256": "ab73d09da2265873d12e64130d2ba00b01fd7f33da8d172aa4bb4606c4171066",
+  "sizeBytes": 110372,
   "tags": [
     "远征",
     "DED"
   ],
-  "version": "1.1.21"
+  "version": "1.2.0"
 }
