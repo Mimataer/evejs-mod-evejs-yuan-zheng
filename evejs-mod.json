@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.2.5/evejs-yuan-zheng-1.2.5.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.2.9/evejs-yuan-zheng-1.2.9.zip"
     }
   ],
   "evejsVersions": [
@@ -32,11 +32,11 @@
   ],
   "repo": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng",
   "requiresRestart": true,
-  "sha256": "1708973a708cb9599a42fdd0f722ae1ad1e36e017fde0d9d5649e16ed6fbc3b0",
-  "sizeBytes": 120161,
+  "sha256": "98a400ec48cf7d70aac86eae8b868d8ac18a2cacb119e675f9f873ea9f256a67",
+  "sizeBytes": 117731,
   "tags": [
     "远征",
     "DED"
   ],
-  "version": "1.2.5"
+  "version": "1.2.9"
 }
