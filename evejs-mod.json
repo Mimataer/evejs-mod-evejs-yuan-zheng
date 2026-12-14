@@ -5,7 +5,7 @@
     "name": "Mimataer"
   },
   "category": "玩法",
-  "changelog": "修复大量占用的问题",
+  "changelog": "",
   "conflicts": [],
   "delisted": false,
   "description": "按 EVE University wiki 还原全部 DED 远征：异常触发、站点生成、房间刷怪、Boss 掉落与星际代理处显示。本包只含远征内容。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.3.2/evejs-yuan-zheng-1.3.2.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.3.3/evejs-yuan-zheng-1.3.3.zip"
     }
   ],
   "evejsVersions": [
@@ -32,11 +32,11 @@
   ],
   "repo": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng",
   "requiresRestart": true,
-  "sha256": "137406ef31b40fa5187ea72ebb7117633a3f79120b86be0075417e7844b21c9a",
-  "sizeBytes": 107217,
+  "sha256": "6d8108ac817519fa22ff1ebeeb4144b35fa8a7d87b45a62345ae76231b70ba2a",
+  "sizeBytes": 102446,
   "tags": [
     "远征",
     "DED"
   ],
-  "version": "1.3.2"
+  "version": "1.3.3"
 }
